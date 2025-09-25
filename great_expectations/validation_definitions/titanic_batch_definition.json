@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "4505d0f7-d1d9-4397-9d27-94ba764705d8",
+      "name": "train"
+    },
+    "batch_definition": {
+      "id": "85258573-4a28-446a-ae1b-d648bbd0ce4e",
+      "name": "titanic1_data_whole"
+    },
+    "datasource": {
+      "id": "08a34805-ccdf-4776-90ac-f5381b17f1b2",
+      "name": "titanic_datasource"
+    }
+  },
+  "id": "e9afb48b-a240-4934-8fe9-d1ad05642f1a",
+  "name": "titanic_batch_definition",
+  "suite": {
+    "id": "d2bbd60f-5e42-4d01-b883-19cba1871c12",
+    "name": "titanic_expectation_suite"
+  }
+}

@@ -93,5 +93,59 @@ fluent_datasources:
           batch definition:
             id: cd0b7da0-2cd3-45d7-a2a3-9f0c7c5f1edb
             partitioner:
+  pandas_source:
+    type: pandas
+    id: 51f64e55-d279-431c-b60b-27162136e5cd
+    assets:
+      titanic_asset:
+        type: dataframe
+        id: ffc55c0e-fb21-42aa-8cd1-cc0cf08c3d71
+        batch_metadata: {}
+        batch_definitions:
+          train_batch:
+            id: 4d2a1846-05d2-4a5c-8dc0-8ae559a25f6d
+            partitioner:
+          train_batch_93877e:
+            id: 0501e024-033a-4f2d-8fcb-43fb8f1b0eaa
+            partitioner:
+          train_batch_e6c771:
+            id: 3f53888d-82b0-4dad-a3b5-24dc5c7e49e8
+            partitioner:
+          train_batch_100c65:
+            id: a7ffc25e-637c-46fa-a5f6-b39d9e608ba7
+            partitioner:
+          train_batch_def:
+            id: 225b42c7-a0b9-44b7-a7d1-bff95cd3668e
+            partitioner:
+  pandas_src:
+    type: pandas
+    id: 051ffa48-8e71-4bcf-a9f8-d14e746e6142
+    assets:
+      train_asset:
+        type: dataframe
+        id: 93a7ea68-b3c5-48f9-a11e-98b5103e3c44
+        batch_metadata: {}
+        batch_definitions:
+          train_batch:
+            id: 88bb5021-6e8b-4092-a9b0-807e3eaa0b9e
+            partitioner:
+  titanic_datasource:
+    type: pandas_filesystem
+    id: 08a34805-ccdf-4776-90ac-f5381b17f1b2
+    assets:
+      train:
+        type: csv
+        id: 4505d0f7-d1d9-4397-9d27-94ba764705d8
+        batch_definitions:
+          titanic_data_whole:
+            id: 3a8728a9-371f-4aba-b7bd-2d7321a7224e
+            partitioner:
+          titanic1_data_whole:
+            id: 85258573-4a28-446a-ae1b-d648bbd0ce4e
+            partitioner:
+      test:
+        type: csv
+        id: 68066ab0-a184-4815-a13d-448022a3d325
+    base_directory: C:\Users\ABC\Desktop\MLTasks\Task4\Dataset
 analytics_enabled:
 data_context_id: 985faf3f-3425-4d42-bd0a-b3da8bc22b63

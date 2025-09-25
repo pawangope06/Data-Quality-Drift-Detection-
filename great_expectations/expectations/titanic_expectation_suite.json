@@ -1,0 +1,33 @@
+{
+  "expectations": [
+    {
+      "id": "7681ca1c-5182-4ca8-8193-8fa096e3aada",
+      "kwargs": {
+        "column": "Age"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "4178c479-25a7-47cf-b3aa-bd3506659cbe",
+      "kwargs": {
+        "column": "Pclass",
+        "value_set": [
+          1,
+          2,
+          3
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    }
+  ],
+  "id": "d2bbd60f-5e42-4d01-b883-19cba1871c12",
+  "meta": {
+    "great_expectations_version": "1.6.2"
+  },
+  "name": "titanic_expectation_suite",
+  "notes": null
+}

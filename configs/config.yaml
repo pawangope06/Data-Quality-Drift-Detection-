@@ -1,0 +1,16 @@
+# Paths for datasets
+data:
+  train_path: "data/train.csv"
+  test_path: "data/test.csv"
+
+# Reports
+reports:
+  folder: "reports"
+  train_validation_json: "reports/train_validation.json"
+  test_validation_json: "reports/test_validation.json"
+  drift_html: "reports/data_drift_report.html"
+  drift_json: "reports/data_drift_report.json"
+
+# Great Expectations
+ge:
+  suite_name: "titanic_suite"
